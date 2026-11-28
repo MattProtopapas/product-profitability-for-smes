@@ -1,0 +1,39 @@
+product_id,product_name,category,units_sold,unit_price,unit_cost,return_rate,handling_minutes,space_units,max_demand_units
+PRD-0001,DarkOliveGreen Blender,Kitchen,858,65.26,28.21,0.0366,0.4,0.5,1012
+PRD-0002,Bisque Chew Toy,Pet Supplies,19892,38.16,26.8,0.1486,3.5,2.11,21922
+PRD-0003,LightSalmon Knife Set,Kitchen,5408,6.39,4.28,0.0319,1.0,1.25,6591
+PRD-0004,LemonChiffon Pet Bed,Pet Supplies,12005,13.26,6.78,0.0321,0.7,0.26,12825
+PRD-0005,Ivory Notebook Set,Office,6992,55.15,31.1,0.0172,1.0,1.11,8425
+PRD-0006,DarkSlateGray Doormat,Home & Garden,2512,31.76,15.28,0.0335,2.2,0.49,2756
+PRD-0007,DarkKhaki Trellis,Home & Garden,12754,20.03,12.75,0.0707,0.9,0.71,16253
+PRD-0008,YellowGreen Backpack,Outdoor,21470,45.56,30.84,0.1257,5.0,1.49,27895
+PRD-0009,DarkCyan Carrier,Pet Supplies,2444,26.26,11.6,0.017,1.6,0.28,2723
+PRD-0010,Peru Hammock,Outdoor,256,90.82,40.12,0.0591,1.6,1.18,315
+PRD-0011,BlanchedAlmond Monitor Stand,Office,12897,11.88,6.7,0.0707,0.8,1.19,14861
+PRD-0012,Black Doormat,Home & Garden,5499,51.12,25.99,0.0165,1.7,1.44,7020
+PRD-0013,DarkGoldenRod Lantern,Home & Garden,4735,34.2,22.79,0.0789,1.8,0.28,5982
+PRD-0014,IndianRed Trellis,Home & Garden,10375,10.3,7.0,0.0624,0.5,1.43,10888
+PRD-0015,Lavender Feeder,Pet Supplies,21299,25.84,17.49,0.1121,4.3,1.77,24606
+PRD-0017,Bisque Monitor Stand,Office,3245,13.79,6.89,0.0149,2.1,0.95,3481
+PRD-0018,Gray Tent,Outdoor,18235,21.59,14.8,0.128,5.3,1.28,22218
+PRD-0019,YellowGreen Planter,Home & Garden,5955,18.68,10.56,0.0259,0.8,0.78,7493
+PRD-0020,PeachPuff Chew Toy,Pet Supplies,642,6.77,3.64,0.012,1.7,0.42,735
+PRD-0021,Indigo Colander,Kitchen,4172,4.52,2.1,0.0572,1.7,1.06,4781
+PRD-0022,RosyBrown Colander,Kitchen,1115,33.37,15.87,0.0488,1.3,0.4,1436
+PRD-0023,LightSeaGreen Doormat,Home & Garden,8004,4.0,2.12,0.008,0.5,0.93,8763
+PRD-0024,AntiqueWhite Notebook Set,Office,5615,7.76,4.88,0.0554,0.9,1.41,7191
+PRD-0025,DimGray Lantern,Home & Garden,11945,16.97,7.13,0.0709,1.0,0.77,13891
+PRD-0027,MediumSpringGreen Desk Lamp,Office,6659,42.34,27.05,0.0248,1.2,0.32,7505
+PRD-0028,LightSeaGreen Chair Mat,Office,13236,11.92,7.88,0.0171,1.1,0.93,13680
+PRD-0029,DeepSkyBlue Plush Toy,Toys,3796,78.84,35.45,0.0161,0.5,0.67,4858
+PRD-0030,IndianRed Trellis,Home & Garden,1199,49.72,31.08,0.0635,2.0,1.47,1468
+PRD-0031,MediumSlateBlue Blender,Kitchen,1348,45.1,20.92,0.0704,1.9,0.46,1719
+PRD-0032,DarkKhaki Desk Lamp,Office,758,8.64,5.46,0.0195,0.9,1.46,821
+PRD-0033,DarkGoldenRod Plush Toy,Toys,4771,28.09,12.55,0.0071,2.0,0.43,6148
+PRD-0034,Olive Organiser,Office,13294,11.39,6.48,0.0137,2.0,0.53,16120
+PRD-0035,DarkGray Trellis,Home & Garden,12720,30.68,15.15,0.0603,0.7,0.29,15254
+PRD-0036,MintCream Notebook Set,Office,9356,42.07,27.88,0.043,1.6,0.72,10185
+PRD-0037,MediumTurquoise Kettle,Kitchen,10213,8.99,5.27,0.0181,1.4,0.91,10214
+PRD-0038,LightGray Monitor Stand,Office,4655,5.34,2.77,0.0381,1.6,0.82,5913
+PRD-0039,Brown Building Set,Toys,11130,28.52,17.1,0.0613,1.6,1.25,11622
+PRD-0040,Salmon Lantern,Home & Garden,1400,15.12,6.73,0.0361,1.5,1.13,1561

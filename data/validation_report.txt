@@ -1,0 +1,10 @@
+Product data validation report
+===============================
+Total rows read:   41
+Rows passed:       38
+Rows rejected:     3
+
+Rejected rows:
+  - Line 17 (product_id=PRD-0016): unit_price: Input should be greater than 0
+  - Line 27 (product_id=PRD-0026): return_rate: Input should be less than 1
+  - Line 42 (product_id=PRD-0040): duplicate product ID, dropped
